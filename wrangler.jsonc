@@ -1,7 +1,8 @@
 {
-  "name": "my-pwa",
-  "compatibility_date": "2026-12-25",
+  "name": "darge",
+  "compatibility_date": "2026-12-29",
   "assets": {
-    "directory": "./"
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
   }
 }
