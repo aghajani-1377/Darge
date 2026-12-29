@@ -1,0 +1,11 @@
+{
+  "title": "درج",
+  "description": "Turns uploaded product specifications into complete, user-friendly UI/UX designs with screens and flows that cover business requirements.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
